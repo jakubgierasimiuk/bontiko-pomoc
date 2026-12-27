@@ -10,6 +10,24 @@
 #voucher a:focus-visible{outline:3px solid white;outline-offset:4px}
 #voucher a:hover{text-decoration:underline}
 #voucher small{display:block;margin-top:12px}
+
+#slots{margin:32px 0;padding:clamp(18px,4vw,30px);border-radius:20px;background:#e2f1e8;scroll-margin-top:12px;overflow-wrap:anywhere}
+#slots h2{margin:0 0 14px;font:500 clamp(26px,5vw,36px)/1.15 Georgia,serif}
+#slots summary{cursor:pointer;list-style:none;color:#123d37;border-radius:12px}
+#slots summary::-webkit-details-marker{display:none}
+#slots summary:focus-visible,#slots a:focus-visible{outline:3px solid #00604f;outline-offset:5px}
+#slots .tickets{display:flex;gap:clamp(4px,1vw,10px);margin:8px 0 18px}
+#slots .tickets i{flex:1;background:#123d37;color:#fffaf0;border:2px solid #123d37;text-align:center;border-radius:6px;padding:10px 0 8px;font:500 24px/1 Georgia,serif}
+#slots .tickets i:after{content:"";display:block;border-top:1px dashed currentColor;margin:9px 0 4px}
+#slots .tickets i:last-child{background:#ffe19b;color:#123d37;border-color:#ffe19b}
+#slots details[open] i:last-child{background:transparent;color:transparent;border:2px dashed #38645c}
+#slots .action{display:inline-block;background:#123d37;color:white;padding:11px 16px;border-radius:12px;font-weight:600;line-height:1.4}
+#slots .again,#slots details[open] .try{display:none}
+#slots details[open] .again{display:inline}
+#slots summary:hover .action{text-decoration:underline}
+#slots details p{margin:14px 0 0}
+#slots .plus{border-top:1px solid #aac9bb;margin:20px 0 8px;padding-top:16px}
+#slots a{display:inline-block;font-weight:650;padding:9px 0}
 </style>
 <main><header><strong>Bontiko</strong><nav><a href="index.html" lang="pl">Polski</a><a href="en.html" lang="en">English</a><a href="de.html" lang="de">Deutsch</a></nav></header>
 <h1>Hilfe</h1><a href="#privacy">Datenschutzerklärung ↓</a> · <a href="regulamin.html#de">Nutzungsbedingungen</a>
@@ -24,6 +42,20 @@
 <h3>Wie behalte ich zwei Termine im Blick?</h3><p>Trage das Ablaufdatum und die frühere Buchungsfrist ein. Markiere die Buchung als erledigt, damit der nächste Termin erscheint. Lege bei einer Rückgabe fest, wann du die Erstattung prüfen willst. Bestätige den Eingang selbst. Bontiko hat keinen Bankzugriff.</p>
 <h3>Keine Erinnerung erhalten?</h3><p>Prüfe Datum und Erinnerung im Eintrag sowie die Mitteilungseinstellungen des Telefons. Das System kann die Zustellung verzögern. Vergleiche gescannte Daten immer mit dem Original.</p>
 <h3>Wie stelle ich Plus wieder her?</h3><p>Bis zu 5 aktive Einträge sind kostenlos. Archivieren schafft Platz. Ein einmaliger Kauf hebt das Limit auf. Öffne mit demselben Konto im selben Store die Einstellungen → Bontiko Plus und stelle den Kauf online wieder her. Dadurch werden keine Einträge wiederhergestellt.</p>
+<article id="slots" aria-labelledby="slots-title">
+<h2 id="slots-title">Brauche ich Plus für den sechsten Eintrag?</h2>
+<p>In diesem Beispiel hast du vier Gutscheine und eine benutzte Kinokarte. Schaffe Platz für einen neuen Gutschein.</p>
+<details>
+<summary>
+<b class="try">5 aktive Einträge</b><b class="again">4 aktive Einträge</b>
+<span class="tickets" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></span>
+<span class="action"><span class="try">Kinokarte archivieren</span><span class="again">Beispiel zurücksetzen</span></span>
+</summary>
+<p>Die Kinokarte bleibt im Archiv. Du kannst jetzt kostenlos einen weiteren Gutschein hinzufügen.</p>
+</details>
+<p class="plus">Du möchtest alle sechs Einträge gleichzeitig aktiv halten? Mit dem einmaligen Kauf von Bontiko Plus entfällt das Limit von fünf aktiven Einträgen.</p>
+<a href="https://play.google.com/store/apps/details?id=pl.bontiko.portfel&amp;hl=de&amp;referrer=utm_source%3Dbontiko_help%26utm_medium%3Dreferral%26utm_campaign%3Dfive_slots%26utm_content%3Dde">Bontiko bei Google Play ansehen <span aria-hidden="true">↗</span></a>
+</article>
 <section id="privacy"><h2>Bontiko · Datenschutzerklärung</h2><small>17. Dezember 2026</small><h3>Wer ist verantwortlich?</h3><p>Jakub Gierasimiuk, Polen, ist Herausgeber von Bontiko und Verantwortlicher für die Daten aus Supportanfragen. Für Datenschutzfragen nutze die obige E-Mail-Adresse.</p>
 <h3>Einträge und Dokumente</h3><p>Einträge, Termine, Beträge, Fotos, Codes und Dokumente liegen lokal auf dem Gerät. Bontiko übermittelt sie nicht an den Herausgeber. Die Texterkennung läuft lokal, unter Android mit Google ML Kit. Es gibt kein Bontiko-Konto, keine Werbung, keinen Datenverkauf und keine eigene Verhaltensanalyse. Fotos, Scans und Mitteilungen sind freiwillig. Berechtigungen verwaltest du in den Systemeinstellungen. Händlerlinks öffnen auf Wunsch externe Seiten.</p>
 <h3>Speicherung und Löschung</h3><p>Einträge bleiben bis zur Löschung erhalten, auch im Archiv. Lösche den Eintrag mit Anhang in der Detailansicht oder entferne die App samt Daten. Externe Originale bleiben erhalten. iPhone-Systemkopien können Einträge enthalten. Verwalte sie in den Systemeinstellungen. Unter Android sind Sicherung und Geräteübertragung der App-Daten deaktiviert. Bewahre die Originale auf.</p>

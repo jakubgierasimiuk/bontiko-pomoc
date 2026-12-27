@@ -10,6 +10,24 @@
 #voucher a:focus-visible{outline:3px solid white;outline-offset:4px}
 #voucher a:hover{text-decoration:underline}
 #voucher small{display:block;margin-top:12px}
+
+#slots{margin:32px 0;padding:clamp(18px,4vw,30px);border-radius:20px;background:#e2f1e8;scroll-margin-top:12px;overflow-wrap:anywhere}
+#slots h2{margin:0 0 14px;font:500 clamp(26px,5vw,36px)/1.15 Georgia,serif}
+#slots summary{cursor:pointer;list-style:none;color:#123d37;border-radius:12px}
+#slots summary::-webkit-details-marker{display:none}
+#slots summary:focus-visible,#slots a:focus-visible{outline:3px solid #00604f;outline-offset:5px}
+#slots .tickets{display:flex;gap:clamp(4px,1vw,10px);margin:8px 0 18px}
+#slots .tickets i{flex:1;background:#123d37;color:#fffaf0;border:2px solid #123d37;text-align:center;border-radius:6px;padding:10px 0 8px;font:500 24px/1 Georgia,serif}
+#slots .tickets i:after{content:"";display:block;border-top:1px dashed currentColor;margin:9px 0 4px}
+#slots .tickets i:last-child{background:#ffe19b;color:#123d37;border-color:#ffe19b}
+#slots details[open] i:last-child{background:transparent;color:transparent;border:2px dashed #38645c}
+#slots .action{display:inline-block;background:#123d37;color:white;padding:11px 16px;border-radius:12px;font-weight:600;line-height:1.4}
+#slots .again,#slots details[open] .try{display:none}
+#slots details[open] .again{display:inline}
+#slots summary:hover .action{text-decoration:underline}
+#slots details p{margin:14px 0 0}
+#slots .plus{border-top:1px solid #aac9bb;margin:20px 0 8px;padding-top:16px}
+#slots a{display:inline-block;font-weight:650;padding:9px 0}
 </style>
 <main><header><strong>Bontiko</strong><nav><a href="index.html" lang="pl">Polski</a><a href="en.html" lang="en">English</a><a href="de.html" lang="de">Deutsch</a></nav></header>
 <h1>Help</h1><a href="#privacy">Privacy policy ↓</a> · <a href="regulamin.html#en">Terms of use</a>
@@ -24,6 +42,20 @@
 <h3>How do I track two dates?</h3><p>Enter the expiry date and the earlier booking deadline. Mark the booking complete to see the next date. For a return, set a date to check your refund and confirm it manually. Bontiko does not connect to your bank.</p>
 <h3>Missing a reminder?</h3><p>Check the date, reminders for that entry and notification settings on your phone. The system can delay delivery. Always check scanned dates against the original.</p>
 <h3>How do I restore Plus?</h3><p>Keep up to 5 active entries for free. Archiving frees a place. A one-time Plus purchase removes this limit. Using the same account and store, open Settings → Bontiko Plus and restore your purchase while online. This does not restore wallet entries.</p>
+<article id="slots" aria-labelledby="slots-title">
+<h2 id="slots-title">Do I need Plus for a sixth entry?</h2>
+<p>This sample wallet holds four vouchers and a used cinema ticket. Try making room for another voucher.</p>
+<details>
+<summary>
+<b class="try">5 active entries</b><b class="again">4 active entries</b>
+<span class="tickets" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></span>
+<span class="action"><span class="try">Archive the ticket</span><span class="again">Reset example</span></span>
+</summary>
+<p>The ticket stays in the archive. You can now add another voucher for free.</p>
+</details>
+<p class="plus">Want to keep all six entries active at once? A one-off purchase of Bontiko Plus removes the limit of five active entries.</p>
+<a href="https://play.google.com/store/apps/details?id=pl.bontiko.portfel&amp;hl=en&amp;referrer=utm_source%3Dbontiko_help%26utm_medium%3Dreferral%26utm_campaign%3Dfive_slots%26utm_content%3Den">View Bontiko on Google Play <span aria-hidden="true">↗</span></a>
+</article>
 <section id="privacy"><h2>Bontiko · Privacy policy</h2><small>17 December 2026</small><h3>Who is responsible?</h3><p>Jakub Gierasimiuk, Poland, publishes Bontiko and controls personal data in support correspondence. Use the email address above for privacy requests.</p>
 <h3>Wallet and documents</h3><p>Entries, dates, amounts, photos, codes and documents stay on the device. Bontiko does not send them to the publisher. Text recognition runs locally, using Google ML Kit on Android. There is no Bontiko account, advertising, data sale or first-party behavioural analytics. Photos, scanning and notifications are optional. Manage permissions in system settings. Opening a merchant link takes you to an external site at your request.</p>
 <h3>Retention and deletion</h3><p>Entries remain until deleted. Archiving keeps them. Delete the entry and attachment from its details, or remove the app and its data. Originals outside the app remain. iPhone system backups may include the wallet. Manage them in system settings. Android wallet backups and device transfers are disabled. Keep your originals.</p>

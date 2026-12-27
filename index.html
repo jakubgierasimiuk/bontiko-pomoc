@@ -10,6 +10,24 @@
 #voucher a:focus-visible{outline:3px solid white;outline-offset:4px}
 #voucher a:hover{text-decoration:underline}
 #voucher small{display:block;margin-top:12px}
+
+#slots{margin:32px 0;padding:clamp(18px,4vw,30px);border-radius:20px;background:#e2f1e8;scroll-margin-top:12px;overflow-wrap:anywhere}
+#slots h2{margin:0 0 14px;font:500 clamp(26px,5vw,36px)/1.15 Georgia,serif}
+#slots summary{cursor:pointer;list-style:none;color:#123d37;border-radius:12px}
+#slots summary::-webkit-details-marker{display:none}
+#slots summary:focus-visible,#slots a:focus-visible{outline:3px solid #00604f;outline-offset:5px}
+#slots .tickets{display:flex;gap:clamp(4px,1vw,10px);margin:8px 0 18px}
+#slots .tickets i{flex:1;background:#123d37;color:#fffaf0;border:2px solid #123d37;text-align:center;border-radius:6px;padding:10px 0 8px;font:500 24px/1 Georgia,serif}
+#slots .tickets i:after{content:"";display:block;border-top:1px dashed currentColor;margin:9px 0 4px}
+#slots .tickets i:last-child{background:#ffe19b;color:#123d37;border-color:#ffe19b}
+#slots details[open] i:last-child{background:transparent;color:transparent;border:2px dashed #38645c}
+#slots .action{display:inline-block;background:#123d37;color:white;padding:11px 16px;border-radius:12px;font-weight:600;line-height:1.4}
+#slots .again,#slots details[open] .try{display:none}
+#slots details[open] .again{display:inline}
+#slots summary:hover .action{text-decoration:underline}
+#slots details p{margin:14px 0 0}
+#slots .plus{border-top:1px solid #aac9bb;margin:20px 0 8px;padding-top:16px}
+#slots a{display:inline-block;font-weight:650;padding:9px 0}
 </style>
 <main><header><strong>Bontiko</strong><nav><a href="index.html" lang="pl">Polski</a><a href="en.html" lang="en">English</a><a href="de.html" lang="de">Deutsch</a></nav></header>
 <h1>Pomoc</h1><a href="#privacy">Polityka prywatności ↓</a> · <a href="regulamin.html#pl">Regulamin</a>
@@ -24,6 +42,20 @@
 <h3>Jak pilnować dwóch dat?</h3><p>Wpisz termin ważności prezentu i wcześniejszy termin rezerwacji. Po rezerwacji zaznacz ją we wpisie. Portfel pokaże kolejną datę. Przy zwrocie ustaw dzień sprawdzenia przelewu i potwierdź wpływ ręcznie. Bontiko nie łączy się z bankiem.</p>
 <h3>Brakuje przypomnienia?</h3><p>Sprawdź datę i włącz przypomnienia we wpisie oraz powiadomienia w ustawieniach telefonu. System może opóźnić powiadomienie. Daty ze skanu zawsze porównuj z oryginałem.</p>
 <h3>Jak odzyskać Plus?</h3><p>Bezpłatnie możesz mieć 5 aktywnych wpisów. Archiwizacja zwalnia miejsce. Jednorazowy zakup Plus znosi limit. Na tym samym koncie w tym samym sklepie otwórz Ustawienia → Bontiko Plus i wybierz przywracanie zakupu. Potrzebne jest połączenie z internetem. Przywrócenie zakupu nie odtwarza wpisów.</p>
+<article id="slots" aria-labelledby="slots-title">
+<h2 id="slots-title">Czy na szósty wpis potrzebuję Plus?</h2>
+<p>W przykładowym portfelu masz cztery bony i wykorzystany bilet do kina. Spróbuj zwolnić miejsce na nowy bon.</p>
+<details>
+<summary>
+<b class="try">5 aktywnych wpisów</b><b class="again">4 aktywne wpisy</b>
+<span class="tickets" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i></span>
+<span class="action"><span class="try">Przenieś bilet do archiwum</span><span class="again">Cofnij w przykładzie</span></span>
+</summary>
+<p>Bilet zostaje w archiwum. Możesz dodać nowy bon za darmo.</p>
+</details>
+<p class="plus">Chcesz mieć wszystkie sześć wpisów aktywnych naraz? Jednorazowy zakup Bontiko Plus znosi limit pięciu aktywnych wpisów.</p>
+<a href="https://play.google.com/store/apps/details?id=pl.bontiko.portfel&amp;hl=pl&amp;referrer=utm_source%3Dbontiko_help%26utm_medium%3Dreferral%26utm_campaign%3Dfive_slots%26utm_content%3Dpl">Zobacz Bontiko w Google Play <span aria-hidden="true">↗</span></a>
+</article>
 <section id="privacy"><h2>Bontiko · Polityka prywatności</h2><small>17 grudnia 2026</small><h3>Kto odpowiada za dane?</h3><p>Wydawcą Bontiko i administratorem danych podanych w korespondencji jest Jakub Gierasimiuk, Polska. W sprawach prywatności napisz na podany wyżej adres.</p>
 <h3>Portfel i dokumenty</h3><p>Treść wpisów, daty, kwoty, zdjęcia, kody i dokumenty są przechowywane lokalnie. Bontiko nie przesyła ich wydawcy. Odczyt tekstu odbywa się na urządzeniu, na Androidzie z użyciem Google ML Kit. Aplikacja nie wymaga konta Bontiko, nie zawiera reklam ani własnego pomiaru zachowań i nie sprzedaje danych. Wybór zdjęć, skanowanie i powiadomienia są dobrowolne. Zgodami zarządzasz w systemie. Link do sklepu otwiera zewnętrzną stronę na Twoje żądanie.</p>
 <h3>Przechowywanie i usuwanie</h3><p>Wpisy pozostają do usunięcia. Archiwizacja ich nie usuwa. Usuń wpis wraz z załącznikiem w jego szczegółach lub usuń aplikację z danymi. Oryginały poza aplikacją pozostają. Na iPhonie kopia systemowa może obejmować portfel. Kopiami zarządzasz w systemie. Android ma wyłączoną kopię i przenoszenie danych portfela. Zachowaj oryginały.</p>
